@@ -47,3 +47,4 @@ Understands the importance of documenting repositories with a README and other d
 Good understanding of the markdown syntax (.md) used for README and other documentation (e.g., inserted titles, images, subsections, code blocks, …)
 The checklist can be used as a guide as you use GitHub throughout the course.
 
+[GitHub Checklist F28WP.docx](https://github.com/nm2064/F28WP/files/12749377/GitHub.Checklist.F28WP.docx)
